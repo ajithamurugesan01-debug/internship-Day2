@@ -1,0 +1,10 @@
+[
+    {
+        "role": "user",
+        "content": "Hi"
+    },
+    {
+        "role": "bot",
+        "content": "Hello! Welcome to Python."
+    }
+]
